@@ -47,13 +47,10 @@
   },
   "devDependencies": {
     "@astrojs/react": "^6.0.0",
-    "@inspectr/ui": "^1.9.3",
-    "@tailwindcss/vite": "^4.3.1",
+    "@inspectr/ui": "../inspectr-ui",
     "@types/react": "^18.3.20",
     "@types/react-dom": "^18.3.6",
-    "astro": "^7.0.3",
-    "tailwindcss": "^3.4.17",
-    "vite": "^8.1.0"
+    "astro": "^7.4.14"
   },
   "publishConfig": {
     "access": "public"
