@@ -22,6 +22,7 @@ git status
 git switch main
 git pull --ff-only
 npm ci
+npm audit fix
 npm run build
 ```
 
