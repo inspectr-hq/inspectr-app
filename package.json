@@ -18,6 +18,7 @@
     "dev": "astro dev",
     "watch": "node scripts/watch.js",
     "build": "astro build",
+    "postbuild": "node scripts/copy-ui-notices.mjs",
     "build:debug": "astro build --mode development",
     "build-copy": "node scripts/build-copy.js",
     "build-copy:debug": "node scripts/build-copy.js debug",
@@ -43,10 +44,10 @@
   },
   "devDependencies": {
     "@astrojs/react": "^6.0.0",
-    "@inspectr/ui": "../inspectr-ui",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "astro": "^7.4.14"
+    "@inspectr/ui": "^2.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "astro": "^7.5.2"
   },
   "publishConfig": {
     "access": "public"
